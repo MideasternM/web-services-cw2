@@ -1,0 +1,12774 @@
+{
+  "documents": {
+    "doc0": "https://quotes.toscrape.com/",
+    "doc1": "https://quotes.toscrape.com/page/10/",
+    "doc2": "https://quotes.toscrape.com/page/2/",
+    "doc3": "https://quotes.toscrape.com/page/3/",
+    "doc4": "https://quotes.toscrape.com/page/4/",
+    "doc5": "https://quotes.toscrape.com/page/5/",
+    "doc6": "https://quotes.toscrape.com/page/6/",
+    "doc7": "https://quotes.toscrape.com/page/7/",
+    "doc8": "https://quotes.toscrape.com/page/8/",
+    "doc9": "https://quotes.toscrape.com/page/9/"
+  },
+  "total_docs": 10,
+  "index": {
+    "the": {
+      "doc0": {
+        "freq": 3,
+        "positions": [
+          0,
+          72,
+          91
+        ]
+      },
+      "doc2": {
+        "freq": 13,
+        "positions": [
+          21,
+          53,
+          75,
+          79,
+          296,
+          331,
+          345,
+          414,
+          459,
+          468,
+          477,
+          487,
+          551
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          145,
+          148
+        ]
+      },
+      "doc4": {
+        "freq": 9,
+        "positions": [
+          0,
+          5,
+          11,
+          16,
+          57,
+          71,
+          110,
+          117,
+          174
+        ]
+      },
+      "doc5": {
+        "freq": 6,
+        "positions": [
+          11,
+          117,
+          121,
+          174,
+          179,
+          216
+        ]
+      },
+      "doc6": {
+        "freq": 5,
+        "positions": [
+          65,
+          132,
+          155,
+          223,
+          231
+        ]
+      },
+      "doc7": {
+        "freq": 7,
+        "positions": [
+          1,
+          54,
+          57,
+          69,
+          152,
+          217,
+          221
+        ]
+      },
+      "doc8": {
+        "freq": 9,
+        "positions": [
+          44,
+          89,
+          123,
+          141,
+          164,
+          174,
+          202,
+          212,
+          249
+        ]
+      },
+      "doc9": {
+        "freq": 15,
+        "positions": [
+          48,
+          84,
+          164,
+          169,
+          171,
+          185,
+          193,
+          201,
+          248,
+          257,
+          271,
+          277,
+          307,
+          310,
+          334
+        ]
+      },
+      "doc1": {
+        "freq": 7,
+        "positions": [
+          0,
+          27,
+          46,
+          99,
+          151,
+          160,
+          190
+        ]
+      }
+    },
+    "world": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          1,
+          30
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          80
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          76
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          213
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          170,
+          308
+        ]
+      }
+    },
+    "as": {
+      "doc0": {
+        "freq": 3,
+        "positions": [
+          2,
+          66,
+          75
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          81,
+          224
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          252
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          194,
+          196
+        ]
+      },
+      "doc7": {
+        "freq": 3,
+        "positions": [
+          7,
+          287,
+          289
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          216
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          330
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          224
+        ]
+      }
+    },
+    "we": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          3,
+          39
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          571
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          91,
+          152
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          218
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          218,
+          227
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          239,
+          252
+        ]
+      }
+    },
+    "have": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          4,
+          192
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          433,
+          444
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          97,
+          255
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          189,
+          218
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          15
+        ]
+      },
+      "doc7": {
+        "freq": 4,
+        "positions": [
+          272,
+          324,
+          340,
+          376
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          54,
+          123,
+          135
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          148
+        ]
+      }
+    },
+    "creat": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          5
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          253
+        ]
+      }
+    },
+    "it": {
+      "doc0": {
+        "freq": 6,
+        "positions": [
+          6,
+          13,
+          31,
+          94,
+          165,
+          226
+        ]
+      },
+      "doc2": {
+        "freq": 9,
+        "positions": [
+          6,
+          34,
+          44,
+          96,
+          209,
+          244,
+          253,
+          411,
+          509
+        ]
+      },
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          151,
+          235,
+          296
+        ]
+      },
+      "doc4": {
+        "freq": 3,
+        "positions": [
+          31,
+          46,
+          208
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          190,
+          222
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          23
+        ]
+      },
+      "doc7": {
+        "freq": 10,
+        "positions": [
+          88,
+          122,
+          127,
+          136,
+          148,
+          167,
+          170,
+          175,
+          270,
+          300
+        ]
+      },
+      "doc8": {
+        "freq": 4,
+        "positions": [
+          67,
+          120,
+          127,
+          147
+        ]
+      },
+      "doc9": {
+        "freq": 4,
+        "positions": [
+          24,
+          177,
+          343,
+          347
+        ]
+      },
+      "doc1": {
+        "freq": 6,
+        "positions": [
+          4,
+          74,
+          138,
+          172,
+          199,
+          231
+        ]
+      }
+    },
+    "is": {
+      "doc0": {
+        "freq": 12,
+        "positions": [
+          7,
+          32,
+          65,
+          69,
+          74,
+          78,
+          120,
+          123,
+          166,
+          216,
+          227,
+          245
+        ]
+      },
+      "doc2": {
+        "freq": 10,
+        "positions": [
+          2,
+          24,
+          418,
+          463,
+          472,
+          481,
+          491,
+          510,
+          550,
+          565
+        ]
+      },
+      "doc3": {
+        "freq": 7,
+        "positions": [
+          40,
+          53,
+          143,
+          180,
+          185,
+          190,
+          236
+        ]
+      },
+      "doc4": {
+        "freq": 8,
+        "positions": [
+          32,
+          47,
+          59,
+          61,
+          115,
+          132,
+          176,
+          209
+        ]
+      },
+      "doc5": {
+        "freq": 7,
+        "positions": [
+          97,
+          120,
+          162,
+          195,
+          225,
+          229,
+          233
+        ]
+      },
+      "doc6": {
+        "freq": 7,
+        "positions": [
+          1,
+          24,
+          137,
+          146,
+          161,
+          191,
+          251
+        ]
+      },
+      "doc7": {
+        "freq": 5,
+        "positions": [
+          99,
+          183,
+          241,
+          248,
+          293
+        ]
+      },
+      "doc8": {
+        "freq": 5,
+        "positions": [
+          53,
+          111,
+          170,
+          253,
+          260
+        ]
+      },
+      "doc9": {
+        "freq": 6,
+        "positions": [
+          21,
+          61,
+          65,
+          104,
+          286,
+          312
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          5,
+          232
+        ]
+      }
+    },
+    "a": {
+      "doc0": {
+        "freq": 10,
+        "positions": [
+          8,
+          70,
+          79,
+          103,
+          147,
+          153,
+          206,
+          214,
+          218,
+          241
+        ]
+      },
+      "doc2": {
+        "freq": 9,
+        "positions": [
+          17,
+          188,
+          211,
+          246,
+          352,
+          419,
+          512,
+          517,
+          546
+        ]
+      },
+      "doc3": {
+        "freq": 6,
+        "positions": [
+          120,
+          128,
+          133,
+          161,
+          166,
+          276
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          135,
+          196
+        ]
+      },
+      "doc5": {
+        "freq": 10,
+        "positions": [
+          0,
+          3,
+          35,
+          42,
+          80,
+          100,
+          147,
+          226,
+          230,
+          234
+        ]
+      },
+      "doc6": {
+        "freq": 6,
+        "positions": [
+          70,
+          74,
+          95,
+          101,
+          177,
+          197
+        ]
+      },
+      "doc7": {
+        "freq": 5,
+        "positions": [
+          11,
+          252,
+          294,
+          306,
+          362
+        ]
+      },
+      "doc8": {
+        "freq": 5,
+        "positions": [
+          3,
+          112,
+          129,
+          197,
+          270
+        ]
+      },
+      "doc9": {
+        "freq": 9,
+        "positions": [
+          5,
+          18,
+          35,
+          57,
+          71,
+          119,
+          124,
+          281,
+          300
+        ]
+      },
+      "doc1": {
+        "freq": 8,
+        "positions": [
+          6,
+          104,
+          116,
+          206,
+          208,
+          220,
+          225,
+          228
+        ]
+      }
+    },
+    "process": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          9
+        ]
+      }
+    },
+    "of": {
+      "doc0": {
+        "freq": 3,
+        "positions": [
+          10,
+          149,
+          155
+        ]
+      },
+      "doc2": {
+        "freq": 15,
+        "positions": [
+          69,
+          98,
+          104,
+          214,
+          298,
+          344,
+          354,
+          461,
+          470,
+          479,
+          489,
+          514,
+          519,
+          532,
+          535
+        ]
+      },
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          33,
+          83,
+          147
+        ]
+      },
+      "doc4": {
+        "freq": 3,
+        "positions": [
+          29,
+          84,
+          198
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          37
+        ]
+      },
+      "doc6": {
+        "freq": 3,
+        "positions": [
+          18,
+          120,
+          211
+        ]
+      },
+      "doc7": {
+        "freq": 4,
+        "positions": [
+          56,
+          120,
+          156,
+          345
+        ]
+      },
+      "doc8": {
+        "freq": 4,
+        "positions": [
+          10,
+          51,
+          132,
+          234
+        ]
+      },
+      "doc9": {
+        "freq": 12,
+        "positions": [
+          86,
+          114,
+          118,
+          126,
+          159,
+          168,
+          184,
+          187,
+          192,
+          203,
+          273,
+          279
+        ]
+      },
+      "doc1": {
+        "freq": 3,
+        "positions": [
+          125,
+          131,
+          198
+        ]
+      }
+    },
+    "our": {
+      "doc0": {
+        "freq": 4,
+        "positions": [
+          11,
+          19,
+          33,
+          45
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          220,
+          230
+        ]
+      }
+    },
+    "think": {
+      "doc0": {
+        "freq": 3,
+        "positions": [
+          12,
+          20,
+          29
+        ]
+      },
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          315,
+          339,
+          442
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          113,
+          124
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          221
+        ]
+      },
+      "doc6": {
+        "freq": 3,
+        "positions": [
+          105,
+          142,
+          147
+        ]
+      },
+      "doc8": {
+        "freq": 7,
+        "positions": [
+          76,
+          77,
+          80,
+          83,
+          86,
+          90,
+          93
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          162
+        ]
+      }
+    },
+    "cannot": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          14
+        ]
+      }
+    },
+    "be": {
+      "doc0": {
+        "freq": 7,
+        "positions": [
+          15,
+          93,
+          107,
+          129,
+          140,
+          169,
+          177
+        ]
+      },
+      "doc2": {
+        "freq": 6,
+        "positions": [
+          38,
+          265,
+          302,
+          320,
+          338,
+          451
+        ]
+      },
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          153,
+          208,
+          219
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          195,
+          214
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          202
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          100
+        ]
+      },
+      "doc7": {
+        "freq": 6,
+        "positions": [
+          101,
+          109,
+          173,
+          185,
+          267,
+          309
+        ]
+      },
+      "doc9": {
+        "freq": 4,
+        "positions": [
+          131,
+          198,
+          220,
+          263
+        ]
+      },
+      "doc1": {
+        "freq": 4,
+        "positions": [
+          14,
+          61,
+          156,
+          163
+        ]
+      }
+    },
+    "chang": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          16,
+          18
+        ]
+      }
+    },
+    "without": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          17,
+          243
+        ]
+      },
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          3,
+          15,
+          240
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          229
+        ]
+      }
+    },
+    "by": {
+      "doc0": {
+        "freq": 10,
+        "positions": [
+          21,
+          47,
+          81,
+          110,
+          135,
+          157,
+          184,
+          204,
+          233,
+          250
+        ]
+      },
+      "doc2": {
+        "freq": 10,
+        "positions": [
+          198,
+          232,
+          255,
+          402,
+          424,
+          452,
+          496,
+          525,
+          554,
+          576
+        ]
+      },
+      "doc3": {
+        "freq": 11,
+        "positions": [
+          66,
+          85,
+          103,
+          135,
+          169,
+          194,
+          227,
+          264,
+          266,
+          284,
+          303
+        ]
+      },
+      "doc4": {
+        "freq": 10,
+        "positions": [
+          21,
+          50,
+          76,
+          99,
+          121,
+          143,
+          159,
+          179,
+          200,
+          220
+        ]
+      },
+      "doc5": {
+        "freq": 11,
+        "positions": [
+          19,
+          49,
+          72,
+          89,
+          110,
+          127,
+          141,
+          164,
+          181,
+          203,
+          237
+        ]
+      },
+      "doc6": {
+        "freq": 11,
+        "positions": [
+          21,
+          28,
+          43,
+          83,
+          122,
+          148,
+          166,
+          182,
+          199,
+          239,
+          255
+        ]
+      },
+      "doc7": {
+        "freq": 10,
+        "positions": [
+          44,
+          64,
+          89,
+          187,
+          201,
+          231,
+          256,
+          315,
+          333,
+          380
+        ]
+      },
+      "doc8": {
+        "freq": 10,
+        "positions": [
+          19,
+          38,
+          68,
+          99,
+          153,
+          181,
+          218,
+          241,
+          265,
+          278
+        ]
+      },
+      "doc9": {
+        "freq": 11,
+        "positions": [
+          12,
+          37,
+          92,
+          140,
+          207,
+          229,
+          264,
+          293,
+          317,
+          346,
+          352
+        ]
+      },
+      "doc1": {
+        "freq": 11,
+        "positions": [
+          19,
+          51,
+          66,
+          86,
+          98,
+          106,
+          139,
+          175,
+          200,
+          214,
+          237
+        ]
+      }
+    },
+    "albert": {
+      "doc0": {
+        "freq": 3,
+        "positions": [
+          22,
+          82,
+          158
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          256
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          228,
+          285
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          180
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          111
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          123
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          13
+        ]
+      }
+    },
+    "einstein": {
+      "doc0": {
+        "freq": 3,
+        "positions": [
+          23,
+          83,
+          159
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          257
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          229,
+          286
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          181
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          112
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          124,
+          174
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          14
+        ]
+      }
+    },
+    "about": {
+      "doc0": {
+        "freq": 10,
+        "positions": [
+          24,
+          51,
+          84,
+          113,
+          138,
+          160,
+          187,
+          208,
+          236,
+          253
+        ]
+      },
+      "doc2": {
+        "freq": 12,
+        "positions": [
+          197,
+          201,
+          236,
+          258,
+          340,
+          405,
+          427,
+          455,
+          499,
+          528,
+          557,
+          579
+        ]
+      },
+      "doc3": {
+        "freq": 11,
+        "positions": [
+          69,
+          89,
+          106,
+          138,
+          172,
+          197,
+          230,
+          270,
+          287,
+          293,
+          306
+        ]
+      },
+      "doc4": {
+        "freq": 10,
+        "positions": [
+          24,
+          54,
+          79,
+          102,
+          125,
+          147,
+          162,
+          182,
+          204,
+          223
+        ]
+      },
+      "doc5": {
+        "freq": 10,
+        "positions": [
+          24,
+          53,
+          75,
+          92,
+          113,
+          144,
+          167,
+          186,
+          207,
+          240
+        ]
+      },
+      "doc6": {
+        "freq": 12,
+        "positions": [
+          31,
+          46,
+          86,
+          125,
+          151,
+          170,
+          185,
+          202,
+          242,
+          247,
+          252,
+          259
+        ]
+      },
+      "doc7": {
+        "freq": 10,
+        "positions": [
+          47,
+          67,
+          92,
+          191,
+          206,
+          235,
+          259,
+          319,
+          336,
+          383
+        ]
+      },
+      "doc8": {
+        "freq": 10,
+        "positions": [
+          22,
+          41,
+          71,
+          102,
+          157,
+          184,
+          221,
+          245,
+          268,
+          281
+        ]
+      },
+      "doc9": {
+        "freq": 10,
+        "positions": [
+          15,
+          40,
+          96,
+          143,
+          210,
+          233,
+          268,
+          296,
+          320,
+          356
+        ]
+      },
+      "doc1": {
+        "freq": 10,
+        "positions": [
+          23,
+          54,
+          70,
+          90,
+          109,
+          142,
+          178,
+          203,
+          217,
+          242
+        ]
+      }
+    },
+    "tag": {
+      "doc0": {
+        "freq": 10,
+        "positions": [
+          25,
+          52,
+          85,
+          114,
+          139,
+          161,
+          188,
+          209,
+          237,
+          254
+        ]
+      },
+      "doc2": {
+        "freq": 10,
+        "positions": [
+          202,
+          237,
+          259,
+          406,
+          428,
+          456,
+          500,
+          529,
+          558,
+          580
+        ]
+      },
+      "doc3": {
+        "freq": 9,
+        "positions": [
+          70,
+          90,
+          107,
+          139,
+          173,
+          198,
+          231,
+          288,
+          307
+        ]
+      },
+      "doc4": {
+        "freq": 10,
+        "positions": [
+          25,
+          55,
+          80,
+          103,
+          126,
+          148,
+          163,
+          183,
+          205,
+          224
+        ]
+      },
+      "doc5": {
+        "freq": 9,
+        "positions": [
+          25,
+          54,
+          93,
+          114,
+          145,
+          168,
+          187,
+          208,
+          241
+        ]
+      },
+      "doc6": {
+        "freq": 10,
+        "positions": [
+          32,
+          47,
+          87,
+          126,
+          152,
+          171,
+          186,
+          203,
+          243,
+          260
+        ]
+      },
+      "doc7": {
+        "freq": 10,
+        "positions": [
+          48,
+          68,
+          93,
+          192,
+          207,
+          236,
+          260,
+          320,
+          337,
+          384
+        ]
+      },
+      "doc8": {
+        "freq": 9,
+        "positions": [
+          23,
+          42,
+          72,
+          103,
+          158,
+          185,
+          222,
+          246,
+          282
+        ]
+      },
+      "doc9": {
+        "freq": 10,
+        "positions": [
+          16,
+          41,
+          97,
+          144,
+          211,
+          234,
+          269,
+          297,
+          321,
+          357
+        ]
+      },
+      "doc1": {
+        "freq": 10,
+        "positions": [
+          24,
+          55,
+          71,
+          91,
+          110,
+          143,
+          179,
+          204,
+          218,
+          243
+        ]
+      }
+    },
+    "change": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          26
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          369
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          169
+        ]
+      }
+    },
+    "deep": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          27
+        ]
+      }
+    },
+    "thought": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          28
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          154
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          6
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          9
+        ]
+      }
+    },
+    "choice": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          34,
+          54
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          58
+        ]
+      }
+    },
+    "harry": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          35
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          37
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          219
+        ]
+      }
+    },
+    "that": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          36,
+          201
+        ]
+      },
+      "doc2": {
+        "freq": 5,
+        "positions": [
+          55,
+          130,
+          137,
+          356,
+          521
+        ]
+      },
+      "doc3": {
+        "freq": 5,
+        "positions": [
+          47,
+          58,
+          125,
+          179,
+          249
+        ]
+      },
+      "doc4": {
+        "freq": 5,
+        "positions": [
+          2,
+          13,
+          43,
+          45,
+          192
+        ]
+      },
+      "doc6": {
+        "freq": 3,
+        "positions": [
+          40,
+          134,
+          226
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          161
+        ]
+      },
+      "doc8": {
+        "freq": 4,
+        "positions": [
+          54,
+          114,
+          125,
+          148
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          196,
+          244,
+          333
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          153
+        ]
+      }
+    },
+    "show": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          37
+        ]
+      }
+    },
+    "what": {
+      "doc0": {
+        "freq": 3,
+        "positions": [
+          38,
+          172,
+          180
+        ]
+      },
+      "doc2": {
+        "freq": 4,
+        "positions": [
+          3,
+          9,
+          286,
+          566
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          215
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          193,
+          198
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          143
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          274
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          31,
+          106
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          60,
+          64,
+          68
+        ]
+      }
+    },
+    "truly": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          40
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          32
+        ]
+      }
+    },
+    "are": {
+      "doc0": {
+        "freq": 4,
+        "positions": [
+          41,
+          56,
+          174,
+          182
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          106,
+          572
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          77,
+          177
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          10
+        ]
+      },
+      "doc7": {
+        "freq": 3,
+        "positions": [
+          199,
+          343,
+          373
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          149,
+          240,
+          253
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          85,
+          195
+        ]
+      }
+    },
+    "far": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          42
+        ]
+      }
+    },
+    "more": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          43
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          376
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          220,
+          224
+        ]
+      },
+      "doc4": {
+        "freq": 4,
+        "positions": [
+          1,
+          6,
+          12,
+          17
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          346
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          165,
+          172
+        ]
+      }
+    },
+    "than": {
+      "doc0": {
+        "freq": 3,
+        "positions": [
+          44,
+          132,
+          175
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          377
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          182,
+          192
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          347
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          117
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          101
+        ]
+      }
+    },
+    "abil": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          46,
+          53
+        ]
+      }
+    },
+    "j": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          48
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          233
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          267
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          51,
+          122
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          204
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          202,
+          232
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          154
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          93
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          20,
+          67
+        ]
+      }
+    },
+    "k": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          49
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          234
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          268
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          52,
+          123
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          205
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          233
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          94
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          21
+        ]
+      }
+    },
+    "rowl": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          50
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          235
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          269
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          53,
+          124
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          206
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          234
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          95
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          22
+        ]
+      }
+    },
+    "there": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          55
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          401
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          39,
+          184
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          0,
+          190
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          240,
+          342
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          103,
+          148
+        ]
+      }
+    },
+    "only": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          57
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          272
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          17,
+          172
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          130,
+          141
+        ]
+      },
+      "doc8": {
+        "freq": 3,
+        "positions": [
+          96,
+          175,
+          203
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          339
+        ]
+      }
+    },
+    "two": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          58
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          297
+        ]
+      }
+    },
+    "way": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          59,
+          200
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          24,
+          32
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          217
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          305
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          47
+        ]
+      }
+    },
+    "to": {
+      "doc0": {
+        "freq": 5,
+        "positions": [
+          60,
+          128,
+          145,
+          168,
+          176
+        ]
+      },
+      "doc2": {
+        "freq": 16,
+        "positions": [
+          12,
+          27,
+          32,
+          94,
+          108,
+          195,
+          216,
+          219,
+          226,
+          229,
+          245,
+          314,
+          319,
+          438,
+          450,
+          568
+        ]
+      },
+      "doc3": {
+        "freq": 7,
+        "positions": [
+          100,
+          157,
+          159,
+          207,
+          218,
+          238,
+          277
+        ]
+      },
+      "doc4": {
+        "freq": 8,
+        "positions": [
+          63,
+          69,
+          105,
+          109,
+          154,
+          165,
+          177,
+          213
+        ]
+      },
+      "doc5": {
+        "freq": 5,
+        "positions": [
+          46,
+          66,
+          102,
+          201,
+          220
+        ]
+      },
+      "doc6": {
+        "freq": 3,
+        "positions": [
+          78,
+          81,
+          173
+        ]
+      },
+      "doc7": {
+        "freq": 13,
+        "positions": [
+          22,
+          32,
+          40,
+          81,
+          95,
+          100,
+          117,
+          128,
+          181,
+          184,
+          243,
+          308,
+          375
+        ]
+      },
+      "doc8": {
+        "freq": 4,
+        "positions": [
+          63,
+          168,
+          255,
+          262
+        ]
+      },
+      "doc9": {
+        "freq": 7,
+        "positions": [
+          28,
+          32,
+          55,
+          70,
+          223,
+          262,
+          288
+        ]
+      },
+      "doc1": {
+        "freq": 10,
+        "positions": [
+          31,
+          38,
+          50,
+          58,
+          77,
+          95,
+          149,
+          155,
+          192,
+          233
+        ]
+      }
+    },
+    "live": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          61,
+          88
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          239,
+          246
+        ]
+      },
+      "doc5": {
+        "freq": 3,
+        "positions": [
+          2,
+          5,
+          16
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          109
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          228,
+          237
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          34,
+          215
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          284
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          43
+        ]
+      }
+    },
+    "your": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          62
+        ]
+      },
+      "doc2": {
+        "freq": 6,
+        "positions": [
+          39,
+          62,
+          110,
+          125,
+          174,
+          178
+        ]
+      },
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          48,
+          63,
+          205
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          35
+        ]
+      },
+      "doc5": {
+        "freq": 3,
+        "positions": [
+          104,
+          129,
+          134
+        ]
+      },
+      "doc7": {
+        "freq": 4,
+        "positions": [
+          61,
+          106,
+          157,
+          312
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          133
+        ]
+      }
+    },
+    "life": {
+      "doc0": {
+        "freq": 3,
+        "positions": [
+          63,
+          87,
+          189
+        ]
+      },
+      "doc2": {
+        "freq": 8,
+        "positions": [
+          1,
+          206,
+          457,
+          490,
+          553,
+          563,
+          564,
+          582
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          200
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          96,
+          115
+        ]
+      },
+      "doc6": {
+        "freq": 4,
+        "positions": [
+          117,
+          245,
+          250,
+          262
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          321
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          280,
+          299
+        ]
+      },
+      "doc1": {
+        "freq": 4,
+        "positions": [
+          45,
+          57,
+          111,
+          145
+        ]
+      }
+    },
+    "one": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          64
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          54
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          187,
+          290
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          72
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          18,
+          69
+        ]
+      },
+      "doc6": {
+        "freq": 3,
+        "positions": [
+          36,
+          209,
+          232
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          130,
+          348
+        ]
+      },
+      "doc8": {
+        "freq": 3,
+        "positions": [
+          176,
+          204,
+          217
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          112
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          28
+        ]
+      }
+    },
+    "though": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          67,
+          76
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          152
+        ]
+      }
+    },
+    "noth": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          68
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          2
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          36,
+          242
+        ]
+      }
+    },
+    "miracle": {
+      "doc0": {
+        "freq": 4,
+        "positions": [
+          71,
+          80,
+          89,
+          90
+        ]
+      }
+    },
+    "other": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          73
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          574
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          31
+        ]
+      }
+    },
+    "everyth": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          77
+        ]
+      },
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          60,
+          140,
+          152
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          350
+        ]
+      }
+    },
+    "inspirational": {
+      "doc0": {
+        "freq": 3,
+        "positions": [
+          86,
+          142,
+          212
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          205,
+          505
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          128,
+          225
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          56,
+          189
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          244,
+          261
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          229
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          219
+        ]
+      }
+    },
+    "person": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          92
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          58
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          117,
+          209
+        ]
+      }
+    },
+    "gentleman": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          95
+        ]
+      }
+    },
+    "or": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          96
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          270
+        ]
+      },
+      "doc3": {
+        "freq": 5,
+        "positions": [
+          6,
+          8,
+          17,
+          43,
+          163
+        ]
+      },
+      "doc5": {
+        "freq": 3,
+        "positions": [
+          41,
+          131,
+          136
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          154
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          205
+        ]
+      }
+    },
+    "lady": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          97
+        ]
+      }
+    },
+    "who": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          98
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          132,
+          169
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          112,
+          189
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          13,
+          123
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          9
+        ]
+      },
+      "doc7": {
+        "freq": 3,
+        "positions": [
+          59,
+          197,
+          227
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          252,
+          259
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          1,
+          73,
+          283
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          82,
+          194
+        ]
+      }
+    },
+    "has": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          99
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          163,
+          234
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          2,
+          7,
+          336
+        ]
+      }
+    },
+    "not": {
+      "doc0": {
+        "freq": 4,
+        "positions": [
+          100,
+          144,
+          183,
+          193
+        ]
+      },
+      "doc2": {
+        "freq": 10,
+        "positions": [
+          264,
+          290,
+          337,
+          400,
+          432,
+          464,
+          473,
+          482,
+          492,
+          511
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          28,
+          254
+        ]
+      },
+      "doc4": {
+        "freq": 3,
+        "positions": [
+          48,
+          82,
+          157
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          192,
+          212
+        ]
+      },
+      "doc6": {
+        "freq": 6,
+        "positions": [
+          5,
+          25,
+          55,
+          64,
+          94,
+          229
+        ]
+      },
+      "doc7": {
+        "freq": 4,
+        "positions": [
+          131,
+          172,
+          194,
+          215
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          201
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          136,
+          241,
+          338
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          196
+        ]
+      }
+    },
+    "pleasure": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          101
+        ]
+      }
+    },
+    "in": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          102,
+          230
+        ]
+      },
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          78,
+          162,
+          422
+        ]
+      },
+      "doc3": {
+        "freq": 6,
+        "positions": [
+          22,
+          37,
+          115,
+          127,
+          144,
+          259
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          173
+        ]
+      },
+      "doc6": {
+        "freq": 4,
+        "positions": [
+          73,
+          106,
+          112,
+          118
+        ]
+      },
+      "doc7": {
+        "freq": 6,
+        "positions": [
+          19,
+          30,
+          75,
+          151,
+          160,
+          284
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          66
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          34,
+          328
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          137
+        ]
+      }
+    },
+    "good": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          104
+        ]
+      },
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          22,
+          541,
+          543
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          291
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          53
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          26,
+          261
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          75
+        ]
+      }
+    },
+    "novel": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          105
+        ]
+      }
+    },
+    "must": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          106
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          122
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          107
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          125
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          36
+        ]
+      }
+    },
+    "intolerab": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          108
+        ]
+      }
+    },
+    "stupid": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          109
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          162
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          160
+        ]
+      }
+    },
+    "jane": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          111
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          29
+        ]
+      },
+      "doc9": {
+        "freq": 4,
+        "positions": [
+          38,
+          141,
+          208,
+          214
+        ]
+      }
+    },
+    "austen": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          112
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          30
+        ]
+      },
+      "doc9": {
+        "freq": 4,
+        "positions": [
+          39,
+          142,
+          209,
+          215
+        ]
+      }
+    },
+    "aliteracy": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          115
+        ]
+      }
+    },
+    "book": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          116
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          544,
+          559
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          206
+        ]
+      },
+      "doc5": {
+        "freq": 3,
+        "positions": [
+          30,
+          43,
+          55
+        ]
+      },
+      "doc6": {
+        "freq": 4,
+        "positions": [
+          133,
+          153,
+          198,
+          204
+        ]
+      },
+      "doc8": {
+        "freq": 4,
+        "positions": [
+          113,
+          160,
+          271,
+          283
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          120,
+          145
+        ]
+      },
+      "doc1": {
+        "freq": 5,
+        "positions": [
+          152,
+          161,
+          180,
+          223,
+          244
+        ]
+      }
+    },
+    "classic": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          117
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          269,
+          284
+        ]
+      }
+    },
+    "humor": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          118,
+          255
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          140,
+          174
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          151
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          94
+        ]
+      },
+      "doc8": {
+        "freq": 5,
+        "positions": [
+          43,
+          73,
+          104,
+          186,
+          247
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          42
+        ]
+      }
+    },
+    "imperfection": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          119
+        ]
+      }
+    },
+    "beauty": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          121
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          142
+        ]
+      }
+    },
+    "madness": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          122
+        ]
+      }
+    },
+    "geniu": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          124
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          158,
+          162
+        ]
+      }
+    },
+    "and": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          125
+        ]
+      },
+      "doc2": {
+        "freq": 14,
+        "positions": [
+          87,
+          90,
+          136,
+          157,
+          181,
+          191,
+          295,
+          317,
+          322,
+          328,
+          373,
+          395,
+          486,
+          545
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          150
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          139
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          158,
+          214
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          159
+        ]
+      },
+      "doc7": {
+        "freq": 10,
+        "positions": [
+          34,
+          105,
+          111,
+          141,
+          223,
+          254,
+          266,
+          279,
+          302,
+          354
+        ]
+      },
+      "doc8": {
+        "freq": 7,
+        "positions": [
+          61,
+          79,
+          82,
+          85,
+          134,
+          211,
+          275
+        ]
+      },
+      "doc9": {
+        "freq": 6,
+        "positions": [
+          63,
+          76,
+          78,
+          156,
+          178,
+          191
+        ]
+      },
+      "doc1": {
+        "freq": 5,
+        "positions": [
+          8,
+          11,
+          80,
+          134,
+          158
+        ]
+      }
+    },
+    "it'": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          126,
+          229
+        ]
+      },
+      "doc2": {
+        "freq": 5,
+        "positions": [
+          16,
+          466,
+          475,
+          484,
+          494
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          78
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          258
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          34
+        ]
+      }
+    },
+    "bett": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          127,
+          167
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          94,
+          144
+        ]
+      }
+    },
+    "absolute": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          130,
+          133
+        ]
+      }
+    },
+    "ridiculou": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          131
+        ]
+      }
+    },
+    "bor": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          134
+        ]
+      }
+    },
+    "marilyn": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          136
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          199
+        ]
+      },
+      "doc5": {
+        "freq": 4,
+        "positions": [
+          73,
+          90,
+          142,
+          165
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          84
+        ]
+      }
+    },
+    "monroe": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          137
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          200
+        ]
+      },
+      "doc5": {
+        "freq": 4,
+        "positions": [
+          74,
+          91,
+          143,
+          166
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          85
+        ]
+      }
+    },
+    "yourself": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          141
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          163,
+          254
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          201
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          71
+        ]
+      },
+      "doc6": {
+        "freq": 3,
+        "positions": [
+          249,
+          254,
+          263
+        ]
+      }
+    },
+    "try": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          143
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          154
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          77
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          62,
+          98
+        ]
+      }
+    },
+    "become": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          146,
+          152
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          177
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          81
+        ]
+      }
+    },
+    "man": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          148,
+          154
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          12,
+          122
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          282
+        ]
+      }
+    },
+    "success": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          150,
+          163
+        ]
+      }
+    },
+    "rath": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          151
+        ]
+      }
+    },
+    "value": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          156,
+          164
+        ]
+      }
+    },
+    "adulthood": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          162
+        ]
+      }
+    },
+    "hat": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          170
+        ]
+      }
+    },
+    "for": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          171,
+          179
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          82,
+          139
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          73
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          75
+        ]
+      },
+      "doc6": {
+        "freq": 3,
+        "positions": [
+          7,
+          179,
+          237
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          5
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          250
+        ]
+      },
+      "doc1": {
+        "freq": 3,
+        "positions": [
+          36,
+          166,
+          173
+        ]
+      }
+    },
+    "you": {
+      "doc0": {
+        "freq": 4,
+        "positions": [
+          173,
+          181,
+          221,
+          247
+        ]
+      },
+      "doc2": {
+        "freq": 22,
+        "positions": [
+          4,
+          25,
+          58,
+          113,
+          119,
+          134,
+          143,
+          166,
+          241,
+          250,
+          262,
+          284,
+          292,
+          299,
+          310,
+          313,
+          333,
+          341,
+          351,
+          359,
+          385,
+          393
+        ]
+      },
+      "doc3": {
+        "freq": 22,
+        "positions": [
+          2,
+          13,
+          21,
+          44,
+          76,
+          79,
+          93,
+          96,
+          119,
+          132,
+          176,
+          178,
+          193,
+          203,
+          215,
+          245,
+          250,
+          262,
+          274,
+          282,
+          298,
+          299
+        ]
+      },
+      "doc4": {
+        "freq": 7,
+        "positions": [
+          3,
+          8,
+          14,
+          65,
+          66,
+          130,
+          216
+        ]
+      },
+      "doc5": {
+        "freq": 8,
+        "positions": [
+          31,
+          59,
+          63,
+          77,
+          83,
+          106,
+          126,
+          177
+        ]
+      },
+      "doc6": {
+        "freq": 4,
+        "positions": [
+          42,
+          129,
+          139,
+          180
+        ]
+      },
+      "doc7": {
+        "freq": 13,
+        "positions": [
+          17,
+          28,
+          38,
+          50,
+          85,
+          115,
+          124,
+          246,
+          271,
+          275,
+          290,
+          297,
+          368
+        ]
+      },
+      "doc8": {
+        "freq": 7,
+        "positions": [
+          11,
+          91,
+          97,
+          121,
+          135,
+          144,
+          193
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          53,
+          218
+        ]
+      },
+      "doc1": {
+        "freq": 6,
+        "positions": [
+          83,
+          112,
+          119,
+          128,
+          147,
+          170
+        ]
+      }
+    },
+    "lov": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          178
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          274
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          34
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          19
+        ]
+      }
+    },
+    "andr": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          185
+        ]
+      }
+    },
+    "gide": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          186
+        ]
+      }
+    },
+    "love": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          190
+        ]
+      },
+      "doc2": {
+        "freq": 9,
+        "positions": [
+          207,
+          278,
+          283,
+          407,
+          462,
+          506,
+          515,
+          536,
+          537
+        ]
+      },
+      "doc3": {
+        "freq": 5,
+        "positions": [
+          1,
+          12,
+          20,
+          71,
+          101
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          98,
+          133
+        ]
+      },
+      "doc5": {
+        "freq": 8,
+        "positions": [
+          95,
+          146,
+          153,
+          210,
+          224,
+          228,
+          232,
+          242
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          34,
+          82
+        ]
+      },
+      "doc7": {
+        "freq": 7,
+        "positions": [
+          76,
+          96,
+          103,
+          182,
+          193,
+          230,
+          239
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          25
+        ]
+      },
+      "doc9": {
+        "freq": 4,
+        "positions": [
+          29,
+          31,
+          43,
+          155
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          73
+        ]
+      }
+    },
+    "i": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          191
+        ]
+      },
+      "doc2": {
+        "freq": 7,
+        "positions": [
+          92,
+          408,
+          430,
+          436,
+          441,
+          443,
+          448
+        ]
+      },
+      "doc3": {
+        "freq": 6,
+        "positions": [
+          0,
+          11,
+          19,
+          26,
+          42,
+          60
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          188
+        ]
+      },
+      "doc6": {
+        "freq": 11,
+        "positions": [
+          3,
+          14,
+          51,
+          58,
+          62,
+          67,
+          92,
+          97,
+          103,
+          108,
+          114
+        ]
+      },
+      "doc7": {
+        "freq": 4,
+        "positions": [
+          5,
+          8,
+          323,
+          339
+        ]
+      },
+      "doc8": {
+        "freq": 9,
+        "positions": [
+          1,
+          8,
+          12,
+          166,
+          172,
+          179,
+          205,
+          231,
+          237
+        ]
+      },
+      "doc9": {
+        "freq": 12,
+        "positions": [
+          99,
+          122,
+          129,
+          134,
+          153,
+          161,
+          166,
+          174,
+          326,
+          331,
+          341,
+          348
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          48
+        ]
+      }
+    },
+    "fail": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          194
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          144,
+          150
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          241,
+          263
+        ]
+      }
+    },
+    "i've": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          195
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          360
+        ]
+      }
+    },
+    "just": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          196
+        ]
+      },
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          47,
+          141,
+          223
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          67
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          137
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          69
+        ]
+      }
+    },
+    "found": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          197
+        ]
+      }
+    },
+    "10": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          198
+        ]
+      }
+    },
+    "000": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          199
+        ]
+      }
+    },
+    "won't": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          202
+        ]
+      }
+    },
+    "work": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          203
+        ]
+      }
+    },
+    "thoma": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          205
+        ]
+      }
+    },
+    "edison": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          207,
+          210
+        ]
+      }
+    },
+    "failure": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          211
+        ]
+      }
+    },
+    "paraphras": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          213
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          108
+        ]
+      }
+    },
+    "woman": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          215
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          81
+        ]
+      }
+    },
+    "like": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          217,
+          246
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          43,
+          409
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          98
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          176
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          87
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          146
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          107
+        ]
+      }
+    },
+    "tea": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          219
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          38,
+          58
+        ]
+      }
+    },
+    "bag": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          220
+        ]
+      }
+    },
+    "never": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          222
+        ]
+      },
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          123,
+          128,
+          301
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          210
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          14,
+          33
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          325
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          28
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          3,
+          8
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          113,
+          188
+        ]
+      }
+    },
+    "know": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          223,
+          248
+        ]
+      },
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          358,
+          389
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          4,
+          29
+        ]
+      },
+      "doc4": {
+        "freq": 3,
+        "positions": [
+          10,
+          155,
+          173
+        ]
+      }
+    },
+    "how": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          224
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          29
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          5
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          109,
+          255
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          212
+        ]
+      }
+    },
+    "strong": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          225
+        ]
+      }
+    },
+    "until": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          228
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          118,
+          127
+        ]
+      }
+    },
+    "hot": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          231
+        ]
+      }
+    },
+    "water": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          232
+        ]
+      }
+    },
+    "eleanor": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          234,
+          239
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          44
+        ]
+      }
+    },
+    "roosevelt": {
+      "doc0": {
+        "freq": 2,
+        "positions": [
+          235,
+          240
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          45
+        ]
+      }
+    },
+    "misattribut": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          238
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          583
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          104,
+          164
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          172
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          322
+        ]
+      }
+    },
+    "day": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          242
+        ]
+      },
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          346
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          39
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          265,
+          296
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          180,
+          217
+        ]
+      }
+    },
+    "sunshine": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          244
+        ]
+      }
+    },
+    "night": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          249
+        ]
+      }
+    },
+    "steve": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          251
+        ]
+      }
+    },
+    "martin": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          252
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          23,
+          182
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          241
+        ]
+      }
+    },
+    "obviou": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          256
+        ]
+      }
+    },
+    "simile": {
+      "doc0": {
+        "freq": 1,
+        "positions": [
+          257
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          116
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          189
+        ]
+      }
+    },
+    "thi": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          0,
+          549
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          23,
+          36
+        ]
+      }
+    },
+    "make": {
+      "doc2": {
+        "freq": 7,
+        "positions": [
+          5,
+          74,
+          133,
+          309,
+          384,
+          392,
+          522
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          118,
+          131
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          79,
+          85
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          41,
+          118
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          56
+        ]
+      }
+    },
+    "no": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          7
+        ]
+      },
+      "doc3": {
+        "freq": 5,
+        "positions": [
+          41,
+          98,
+          109,
+          186,
+          301
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          68,
+          170
+        ]
+      },
+      "doc6": {
+        "freq": 3,
+        "positions": [
+          16,
+          89,
+          192
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          129,
+          281
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          105
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          210
+        ]
+      }
+    },
+    "matt": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          8,
+          288
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          191
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          211
+        ]
+      }
+    },
+    "you're": {
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          10,
+          30,
+          148
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          116
+        ]
+      }
+    },
+    "go": {
+      "doc2": {
+        "freq": 7,
+        "positions": [
+          11,
+          31,
+          52,
+          68,
+          88,
+          107,
+          439
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          20,
+          62
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          374
+        ]
+      },
+      "doc8": {
+        "freq": 3,
+        "positions": [
+          29,
+          254,
+          261
+        ]
+      }
+    },
+    "mess": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          13,
+          33
+        ]
+      }
+    },
+    "up": {
+      "doc2": {
+        "freq": 9,
+        "positions": [
+          14,
+          35,
+          116,
+          121,
+          180,
+          218,
+          228,
+          413,
+          446
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          236
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          149
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          94,
+          139
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          238
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          79
+        ]
+      }
+    },
+    "sometime": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          15
+        ]
+      }
+    },
+    "universal": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          18
+        ]
+      }
+    },
+    "truth": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          19
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          58
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          192
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          311,
+          325
+        ]
+      },
+      "doc1": {
+        "freq": 5,
+        "positions": [
+          1,
+          25,
+          100,
+          191,
+          205
+        ]
+      }
+    },
+    "but": {
+      "doc2": {
+        "freq": 9,
+        "positions": [
+          20,
+          46,
+          112,
+          222,
+          280,
+          305,
+          347,
+          440,
+          516
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          35
+        ]
+      },
+      "doc4": {
+        "freq": 4,
+        "positions": [
+          38,
+          90,
+          116,
+          134
+        ]
+      },
+      "doc5": {
+        "freq": 4,
+        "positions": [
+          70,
+          151,
+          155,
+          197
+        ]
+      },
+      "doc6": {
+        "freq": 3,
+        "positions": [
+          54,
+          61,
+          216
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          159,
+          359
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          199
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          344
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          93
+        ]
+      }
+    },
+    "part": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          23,
+          353
+        ]
+      }
+    },
+    "get": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          26
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          273,
+          281
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          34
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          96
+        ]
+      }
+    },
+    "decide": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          28
+        ]
+      }
+    },
+    "girl": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          36
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          94,
+          149
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          72
+        ]
+      }
+    },
+    "will": {
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          37,
+          170,
+          349
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          272,
+          280
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          9,
+          194
+        ]
+      },
+      "doc7": {
+        "freq": 4,
+        "positions": [
+          108,
+          168,
+          171,
+          176
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          56,
+          214
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          219,
+          246,
+          259
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          60,
+          162
+        ]
+      }
+    },
+    "friend": {
+      "doc2": {
+        "freq": 8,
+        "positions": [
+          40,
+          65,
+          77,
+          203,
+          231,
+          239,
+          542,
+          561
+        ]
+      },
+      "doc6": {
+        "freq": 3,
+        "positions": [
+          13,
+          193,
+          205
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          131
+        ]
+      }
+    },
+    "they'll": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          41,
+          85
+        ]
+      }
+    },
+    "act": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          42
+        ]
+      }
+    },
+    "anyway": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          45
+        ]
+      }
+    },
+    "rememb": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          48,
+          72
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          72
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          46,
+          67,
+          89
+        ]
+      }
+    },
+    "some": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          49,
+          51
+        ]
+      },
+      "doc7": {
+        "freq": 3,
+        "positions": [
+          277,
+          350,
+          355
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          26
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          216
+        ]
+      }
+    },
+    "come": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          50,
+          86
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          351,
+          356
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          51
+        ]
+      }
+    },
+    "stay": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          56
+        ]
+      }
+    },
+    "with": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          57
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          96
+        ]
+      },
+      "doc7": {
+        "freq": 7,
+        "positions": [
+          3,
+          139,
+          269,
+          303,
+          311,
+          330,
+          378
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          46
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          176
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          16,
+          103
+        ]
+      }
+    },
+    "through": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          59
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          15
+        ]
+      }
+    },
+    "they're": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          61
+        ]
+      }
+    },
+    "true": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          63
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          183
+        ]
+      }
+    },
+    "best": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          64,
+          76
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          249,
+          258
+        ]
+      }
+    },
+    "don't": {
+      "doc2": {
+        "freq": 7,
+        "positions": [
+          66,
+          167,
+          251,
+          365,
+          368,
+          371,
+          374
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          276
+        ]
+      }
+    },
+    "let": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          67,
+          387
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          326
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          256
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          41
+        ]
+      }
+    },
+    "them": {
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          70,
+          99,
+          105
+        ]
+      },
+      "doc3": {
+        "freq": 4,
+        "positions": [
+          102,
+          211,
+          217,
+          223
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          286
+        ]
+      }
+    },
+    "also": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          71
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          123
+        ]
+      }
+    },
+    "sist": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          73,
+          208
+        ]
+      }
+    },
+    "lover": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          83
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          119
+        ]
+      }
+    },
+    "well": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          84
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          253
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          111
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          163
+        ]
+      }
+    },
+    "too": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          89
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          211
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          304
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          164
+        ]
+      }
+    },
+    "baby": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          91
+        ]
+      }
+    },
+    "hate": {
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          93,
+          465,
+          503
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          238
+        ]
+      }
+    },
+    "say": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          95
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          195
+        ]
+      }
+    },
+    "most": {
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          97,
+          182,
+          332
+        ]
+      }
+    },
+    "actual": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          100
+        ]
+      }
+    },
+    "pretty": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          101
+        ]
+      }
+    },
+    "much": {
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          102,
+          194,
+          225
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          151
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          110
+        ]
+      }
+    },
+    "all": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          103
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          258
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          83,
+          129
+        ]
+      },
+      "doc7": {
+        "freq": 7,
+        "positions": [
+          79,
+          98,
+          145,
+          195,
+          225,
+          245,
+          366
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          117,
+          235
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          102,
+          188
+        ]
+      }
+    },
+    "break": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          109,
+          361
+        ]
+      }
+    },
+    "heart": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          111,
+          363
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          107
+        ]
+      }
+    },
+    "can't": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          114,
+          242
+        ]
+      }
+    },
+    "give": {
+      "doc2": {
+        "freq": 5,
+        "positions": [
+          115,
+          120,
+          329,
+          350,
+          380
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          160
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          126
+        ]
+      }
+    },
+    "because": {
+      "doc2": {
+        "freq": 4,
+        "positions": [
+          117,
+          142,
+          164,
+          186
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          25
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          171
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          80,
+          340,
+          345
+        ]
+      }
+    },
+    "if": {
+      "doc2": {
+        "freq": 5,
+        "positions": [
+          118,
+          165,
+          240,
+          281,
+          306
+        ]
+      },
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          92,
+          202,
+          214
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          76
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          91,
+          128
+        ]
+      },
+      "doc7": {
+        "freq": 4,
+        "positions": [
+          13,
+          24,
+          35,
+          114
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          0,
+          95
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          47,
+          133
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          159,
+          230
+        ]
+      }
+    },
+    "you'll": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          122,
+          127
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          19
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          208
+        ]
+      }
+    },
+    "find": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          124,
+          129
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          70
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          79,
+          248
+        ]
+      }
+    },
+    "soulmate": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          126
+        ]
+      }
+    },
+    "half": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          131
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          304
+        ]
+      }
+    },
+    "whole": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          135
+        ]
+      }
+    },
+    "goe": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          138
+        ]
+      }
+    },
+    "once": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          145
+        ]
+      }
+    },
+    "doesn't": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          146
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          141
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          152,
+          156
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          149
+        ]
+      }
+    },
+    "mean": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          147
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          44
+        ]
+      }
+    },
+    "gonna": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          149
+        ]
+      }
+    },
+    "at": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          151
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          242,
+          257
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          222
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          97,
+          251
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          290
+        ]
+      }
+    },
+    "keep": {
+      "doc2": {
+        "freq": 4,
+        "positions": [
+          153,
+          173,
+          177,
+          184
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          103,
+          108
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          121
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          234
+        ]
+      }
+    },
+    "hold": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          155,
+          325
+        ]
+      }
+    },
+    "on": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          156
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          40
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          58,
+          140
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          200,
+          314
+        ]
+      }
+    },
+    "alway": {
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          158,
+          159,
+          160
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          190
+        ]
+      }
+    },
+    "believe": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          161
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          60,
+          157
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          327,
+          332
+        ]
+      }
+    },
+    "then": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          168
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          140
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          169
+        ]
+      }
+    },
+    "sweetie": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          171
+        ]
+      }
+    },
+    "so": {
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          172,
+          193,
+          364
+        ]
+      },
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          45,
+          56,
+          247
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          62
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          220
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          77
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          40
+        ]
+      }
+    },
+    "head": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          175
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          36
+        ]
+      }
+    },
+    "high": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          176
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          305
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          87
+        ]
+      }
+    },
+    "chin": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          179
+        ]
+      }
+    },
+    "important": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          183
+        ]
+      }
+    },
+    "smil": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          185
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          132
+        ]
+      }
+    },
+    "life'": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          187
+        ]
+      }
+    },
+    "beautiful": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          189
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          7
+        ]
+      }
+    },
+    "th": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          190
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          292
+        ]
+      },
+      "doc4": {
+        "freq": 3,
+        "positions": [
+          7,
+          89,
+          95
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          37
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          65
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          116
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          10,
+          121
+        ]
+      }
+    },
+    "there'": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          192
+        ]
+      }
+    },
+    "smile": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          196,
+          381
+        ]
+      }
+    },
+    "heartbreak": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          204
+        ]
+      }
+    },
+    "take": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          210
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          75
+        ]
+      }
+    },
+    "great": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          212
+        ]
+      },
+      "doc4": {
+        "freq": 3,
+        "positions": [
+          88,
+          97,
+          119
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          17
+        ]
+      }
+    },
+    "deal": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          213
+        ]
+      }
+    },
+    "bravery": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          215
+        ]
+      }
+    },
+    "stand": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          217,
+          227
+        ]
+      }
+    },
+    "enemy": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          221
+        ]
+      }
+    },
+    "courage": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          238
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          76,
+          92
+        ]
+      }
+    },
+    "explain": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          243
+        ]
+      }
+    },
+    "six": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          247
+        ]
+      }
+    },
+    "year": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          248
+        ]
+      }
+    },
+    "old": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          249
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          313
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          221
+        ]
+      }
+    },
+    "understand": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          252,
+          261
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          178,
+          186
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          115
+        ]
+      }
+    },
+    "simplic": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          260
+        ]
+      }
+    },
+    "may": {
+      "doc2": {
+        "freq": 5,
+        "positions": [
+          263,
+          277,
+          300,
+          336,
+          431
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          152
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          194
+        ]
+      }
+    },
+    "her": {
+      "doc2": {
+        "freq": 11,
+        "positions": [
+          266,
+          268,
+          271,
+          327,
+          330,
+          355,
+          362,
+          367,
+          370,
+          388,
+          397
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          86
+        ]
+      }
+    },
+    "first": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          267
+        ]
+      }
+    },
+    "last": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          269
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          62
+        ]
+      }
+    },
+    "she": {
+      "doc2": {
+        "freq": 10,
+        "positions": [
+          273,
+          276,
+          282,
+          307,
+          335,
+          348,
+          357,
+          378,
+          383,
+          391
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          161
+        ]
+      }
+    },
+    "before": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          275
+        ]
+      },
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          6,
+          160
+        ]
+      }
+    },
+    "again": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          279
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          228
+        ]
+      }
+    },
+    "now": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          285
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          138
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          370
+        ]
+      }
+    },
+    "else": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          287
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          136,
+          145
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          351
+        ]
+      }
+    },
+    "she'": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          289,
+          399
+        ]
+      }
+    },
+    "perfect": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          291,
+          303
+        ]
+      }
+    },
+    "aren't": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          293
+        ]
+      }
+    },
+    "eith": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          294
+        ]
+      }
+    },
+    "togeth": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          304
+        ]
+      }
+    },
+    "can": {
+      "doc2": {
+        "freq": 4,
+        "positions": [
+          308,
+          334,
+          360,
+          379
+        ]
+      },
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          117,
+          130
+        ]
+      },
+      "doc4": {
+        "freq": 3,
+        "positions": [
+          86,
+          92,
+          172
+        ]
+      },
+      "doc5": {
+        "freq": 5,
+        "positions": [
+          32,
+          78,
+          84,
+          124,
+          176
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          140
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          291
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          92
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          197,
+          302
+        ]
+      }
+    },
+    "laugh": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          311
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          82
+        ]
+      }
+    },
+    "cause": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          312
+        ]
+      }
+    },
+    "twice": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          316
+        ]
+      }
+    },
+    "admit": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          318
+        ]
+      }
+    },
+    "human": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          321
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          189
+        ]
+      }
+    },
+    "mak": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          323,
+          573
+        ]
+      }
+    },
+    "mistake": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          324
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          6,
+          17
+        ]
+      }
+    },
+    "onto": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          326
+        ]
+      }
+    },
+    "every": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          342
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          74
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          38
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          6
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          179
+        ]
+      }
+    },
+    "second": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          343
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          82
+        ]
+      }
+    },
+    "hurt": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          366
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          64,
+          142
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          97
+        ]
+      }
+    },
+    "analyze": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          372
+        ]
+      }
+    },
+    "expect": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          375
+        ]
+      }
+    },
+    "when": {
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          382,
+          390,
+          398
+        ]
+      },
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          7,
+          59,
+          295
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          208
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          115
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          52,
+          121
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          33
+        ]
+      }
+    },
+    "happy": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          386
+        ]
+      }
+    },
+    "mad": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          394
+        ]
+      }
+    },
+    "miss": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          396
+        ]
+      }
+    },
+    "bob": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          403
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          304
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          77
+        ]
+      }
+    },
+    "marley": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          404
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          305
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          78
+        ]
+      }
+    },
+    "nonsense": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          410
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          314
+        ]
+      }
+    },
+    "wake": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          412
+        ]
+      }
+    },
+    "brain": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          415
+        ]
+      }
+    },
+    "cell": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          416
+        ]
+      }
+    },
+    "fantasy": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          417,
+          429
+        ]
+      }
+    },
+    "necessary": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          420
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          154
+        ]
+      }
+    },
+    "ingredient": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          421
+        ]
+      }
+    },
+    "liv": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          423
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          256
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          222
+        ]
+      }
+    },
+    "dr": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          425
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          195
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          22
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          381
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          100
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          215
+        ]
+      }
+    },
+    "seuss": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          426
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          196
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          23,
+          28
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          382
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          101
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          216
+        ]
+      }
+    },
+    "gone": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          434
+        ]
+      }
+    },
+    "where": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          435,
+          447
+        ]
+      },
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          10
+        ]
+      }
+    },
+    "intend": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          437
+        ]
+      }
+    },
+    "end": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          445
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          215
+        ]
+      }
+    },
+    "need": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          449
+        ]
+      }
+    },
+    "dougla": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          453
+        ]
+      }
+    },
+    "adam": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          454
+        ]
+      }
+    },
+    "navigation": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          458
+        ]
+      }
+    },
+    "opposite": {
+      "doc2": {
+        "freq": 5,
+        "positions": [
+          460,
+          469,
+          478,
+          488,
+          507
+        ]
+      }
+    },
+    "indifference": {
+      "doc2": {
+        "freq": 5,
+        "positions": [
+          467,
+          476,
+          485,
+          495,
+          504
+        ]
+      }
+    },
+    "art": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          471
+        ]
+      }
+    },
+    "ugli": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          474
+        ]
+      }
+    },
+    "faith": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          480
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          359
+        ]
+      }
+    },
+    "heresy": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          483
+        ]
+      }
+    },
+    "death": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          493
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          114,
+          127
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          238
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          274,
+          298
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          56
+        ]
+      }
+    },
+    "elie": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          497
+        ]
+      }
+    },
+    "wiesel": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          498
+        ]
+      }
+    },
+    "activism": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          501
+        ]
+      }
+    },
+    "apathy": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          502
+        ]
+      }
+    },
+    "philosophy": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          508
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          105
+        ]
+      }
+    },
+    "lack": {
+      "doc2": {
+        "freq": 4,
+        "positions": [
+          513,
+          518,
+          531,
+          534
+        ]
+      }
+    },
+    "friendship": {
+      "doc2": {
+        "freq": 4,
+        "positions": [
+          520,
+          530,
+          533,
+          562
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          81
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          33
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          24
+        ]
+      }
+    },
+    "unhappy": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          523,
+          539
+        ]
+      }
+    },
+    "marriage": {
+      "doc2": {
+        "freq": 3,
+        "positions": [
+          524,
+          538,
+          540
+        ]
+      }
+    },
+    "friedrich": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          526
+        ]
+      }
+    },
+    "nietzsche": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          527
+        ]
+      }
+    },
+    "sleepy": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          547
+        ]
+      }
+    },
+    "conscience": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          548
+        ]
+      }
+    },
+    "ideal": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          552
+        ]
+      }
+    },
+    "mark": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          555
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          334
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          279
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          294,
+          318,
+          323
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          201
+        ]
+      }
+    },
+    "twain": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          556
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          335
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          280
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          295,
+          319,
+          324
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          202
+        ]
+      }
+    },
+    "content": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          560
+        ]
+      }
+    },
+    "happen": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          567
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          33
+        ]
+      },
+      "doc7": {
+        "freq": 4,
+        "positions": [
+          16,
+          27,
+          37,
+          43
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          150
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          69
+        ]
+      }
+    },
+    "us": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          569
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          85
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          238
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          210
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          251
+        ]
+      }
+    },
+    "while": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          570
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          309
+        ]
+      }
+    },
+    "plan": {
+      "doc2": {
+        "freq": 2,
+        "positions": [
+          575,
+          587
+        ]
+      }
+    },
+    "allen": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          577
+        ]
+      }
+    },
+    "saund": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          578
+        ]
+      }
+    },
+    "fate": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          581
+        ]
+      }
+    },
+    "john": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          584
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          219
+        ]
+      }
+    },
+    "lennon": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          585
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          220
+        ]
+      }
+    },
+    "plann": {
+      "doc2": {
+        "freq": 1,
+        "positions": [
+          586
+        ]
+      }
+    },
+    "from": {
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          9,
+          155,
+          275
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          352,
+          357
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          26,
+          30,
+          276
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          122
+        ]
+      }
+    },
+    "simp": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          14
+        ]
+      }
+    },
+    "problem": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          16
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          2
+        ]
+      }
+    },
+    "pride": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          18
+        ]
+      }
+    },
+    "do": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          27
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          87,
+          93
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          87
+        ]
+      },
+      "doc6": {
+        "freq": 4,
+        "positions": [
+          6,
+          35,
+          59,
+          228
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          214,
+          247
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          247
+        ]
+      }
+    },
+    "any": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          30
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          170
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          115,
+          291
+        ]
+      }
+    },
+    "which": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          38,
+          260
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          233
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          272
+        ]
+      }
+    },
+    "intimate": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          46,
+          57
+        ]
+      }
+    },
+    "hand": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          49,
+          55
+        ]
+      }
+    },
+    "upon": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          50
+        ]
+      }
+    },
+    "my": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          51,
+          54
+        ]
+      },
+      "doc6": {
+        "freq": 4,
+        "positions": [
+          12,
+          26,
+          110,
+          116
+        ]
+      },
+      "doc7": {
+        "freq": 3,
+        "positions": [
+          327,
+          331,
+          371
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          16
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          127,
+          182
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          44
+        ]
+      }
+    },
+    "chest": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          52
+        ]
+      }
+    },
+    "fall": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          61
+        ]
+      }
+    },
+    "asleep": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          62
+        ]
+      }
+    },
+    "eye": {
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          64,
+          146,
+          168
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          135
+        ]
+      }
+    },
+    "close": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          65
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          213
+        ]
+      }
+    },
+    "pablo": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          67
+        ]
+      }
+    },
+    "neruda": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          68
+        ]
+      }
+    },
+    "poetry": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          72
+        ]
+      }
+    },
+    "minute": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          75
+        ]
+      }
+    },
+    "angry": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          78
+        ]
+      }
+    },
+    "lose": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          80
+        ]
+      }
+    },
+    "sixty": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          81
+        ]
+      }
+    },
+    "happi": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          84,
+          91
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          212
+        ]
+      }
+    },
+    "ralph": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          86
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          316
+        ]
+      }
+    },
+    "waldo": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          87
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          317
+        ]
+      }
+    },
+    "emerson": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          88
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          318
+        ]
+      }
+    },
+    "judge": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          94
+        ]
+      }
+    },
+    "people": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          95
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          20
+        ]
+      },
+      "doc8": {
+        "freq": 3,
+        "positions": [
+          27,
+          55,
+          273
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          151
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          193
+        ]
+      }
+    },
+    "time": {
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          99,
+          156,
+          158
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          7
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          49,
+          292
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          35
+        ]
+      }
+    },
+    "moth": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          104
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          100,
+          106
+        ]
+      }
+    },
+    "teresa": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          105
+        ]
+      },
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          101,
+          107
+        ]
+      }
+    },
+    "attribut": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          108
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          169
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          48,
+          88
+        ]
+      }
+    },
+    "source": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          110
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          171
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          90
+        ]
+      }
+    },
+    "anyone": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          111
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          0
+        ]
+      }
+    },
+    "sitt": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          114,
+          126
+        ]
+      }
+    },
+    "church": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          116
+        ]
+      }
+    },
+    "christian": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          121
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          329,
+          358
+        ]
+      }
+    },
+    "garage": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          129
+        ]
+      }
+    },
+    "car": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          134
+        ]
+      }
+    },
+    "garrison": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          136
+        ]
+      }
+    },
+    "keillor": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          137
+        ]
+      }
+    },
+    "religion": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          141
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          360
+        ]
+      }
+    },
+    "behold": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          149,
+          165
+        ]
+      }
+    },
+    "misinform": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          164
+        ]
+      }
+    },
+    "black": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          167
+        ]
+      }
+    },
+    "jim": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          170
+        ]
+      }
+    },
+    "henson": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          171
+        ]
+      }
+    },
+    "today": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          175
+        ]
+      }
+    },
+    "truer": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          181
+        ]
+      }
+    },
+    "alive": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          188
+        ]
+      }
+    },
+    "youer": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          191
+        ]
+      }
+    },
+    "comedy": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          199
+        ]
+      }
+    },
+    "want": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          204,
+          216
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          116
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          49,
+          154
+        ]
+      }
+    },
+    "children": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          206,
+          232
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          174,
+          181
+        ]
+      }
+    },
+    "intelligent": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          209,
+          221
+        ]
+      }
+    },
+    "read": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          210,
+          222
+        ]
+      },
+      "doc4": {
+        "freq": 4,
+        "positions": [
+          4,
+          27,
+          153,
+          169
+        ]
+      },
+      "doc5": {
+        "freq": 7,
+        "positions": [
+          1,
+          15,
+          26,
+          27,
+          28,
+          29,
+          57
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          131,
+          138
+        ]
+      },
+      "doc8": {
+        "freq": 4,
+        "positions": [
+          119,
+          162,
+          277,
+          285
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          108,
+          147,
+          225
+        ]
+      }
+    },
+    "fairy": {
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          212,
+          225,
+          233
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          226
+        ]
+      }
+    },
+    "tale": {
+      "doc3": {
+        "freq": 3,
+        "positions": [
+          213,
+          226,
+          234
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          227
+        ]
+      }
+    },
+    "impossible": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          237
+        ]
+      }
+    },
+    "someth": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          243
+        ]
+      },
+      "doc7": {
+        "freq": 3,
+        "positions": [
+          14,
+          25,
+          42
+        ]
+      }
+    },
+    "unless": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          244
+        ]
+      }
+    },
+    "cautious": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          248
+        ]
+      }
+    },
+    "might": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          251
+        ]
+      },
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          217
+        ]
+      }
+    },
+    "case": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          261
+        ]
+      }
+    },
+    "default": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          265
+        ]
+      }
+    },
+    "logic": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          271
+        ]
+      }
+    },
+    "z": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          278
+        ]
+      }
+    },
+    "imagination": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          279,
+          289
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          20
+        ]
+      }
+    },
+    "everywhere": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          283
+        ]
+      }
+    },
+    "music": {
+      "doc3": {
+        "freq": 2,
+        "positions": [
+          294,
+          308
+        ]
+      },
+      "doc6": {
+        "freq": 4,
+        "positions": [
+          107,
+          113,
+          121,
+          127
+        ]
+      }
+    },
+    "hit": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          297
+        ]
+      }
+    },
+    "feel": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          300
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          86
+        ]
+      }
+    },
+    "pain": {
+      "doc3": {
+        "freq": 1,
+        "positions": [
+          302
+        ]
+      }
+    },
+    "learn": {
+      "doc4": {
+        "freq": 3,
+        "positions": [
+          15,
+          26,
+          185
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          65
+        ]
+      }
+    },
+    "place": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          18
+        ]
+      }
+    },
+    "course": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          30
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          52
+        ]
+      }
+    },
+    "inside": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          34
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          130
+        ]
+      }
+    },
+    "why": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          39
+        ]
+      }
+    },
+    "earth": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          41
+        ]
+      }
+    },
+    "should": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          42
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          50
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          12
+        ]
+      }
+    },
+    "real": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          49
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          118
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          11
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          107
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          154
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          84,
+          114
+        ]
+      }
+    },
+    "dumbledore": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          56
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          209
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          2
+        ]
+      }
+    },
+    "everyone": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          60
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          135,
+          144
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          239
+        ]
+      }
+    },
+    "got": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          68
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          30
+        ]
+      }
+    },
+    "worth": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          73
+        ]
+      }
+    },
+    "suff": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          74
+        ]
+      }
+    },
+    "small": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          94
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          71
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          213
+        ]
+      }
+    },
+    "organiz": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          112
+        ]
+      }
+    },
+    "mind": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          113
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          50,
+          75
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          221,
+          245
+        ]
+      }
+    },
+    "next": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          118
+        ]
+      }
+    },
+    "adventure": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          120
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          65,
+          72
+        ]
+      }
+    },
+    "nee": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          131
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          222,
+          227
+        ]
+      }
+    },
+    "little": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          136
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          142
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          194
+        ]
+      }
+    },
+    "chocolate": {
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          137,
+          149
+        ]
+      }
+    },
+    "charle": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          144
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          45
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          39
+        ]
+      }
+    },
+    "m": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          145
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          173
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          68
+        ]
+      }
+    },
+    "schulz": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          146
+        ]
+      }
+    },
+    "food": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          150
+        ]
+      }
+    },
+    "we're": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          156
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          73
+        ]
+      }
+    },
+    "alone": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          158
+        ]
+      }
+    },
+    "william": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          160
+        ]
+      }
+    },
+    "nicholson": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          161
+        ]
+      }
+    },
+    "c": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          166
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          50
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          188
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          243
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          230,
+          265,
+          353
+        ]
+      }
+    },
+    "s": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          167
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          51
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          189
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          231,
+          266,
+          354
+        ]
+      }
+    },
+    "lewi": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          168
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          52
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          190
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          232,
+          267,
+          355
+        ]
+      }
+    },
+    "fool": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          171
+        ]
+      }
+    },
+    "point": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          175
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          124
+        ]
+      }
+    },
+    "knowledge": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          184
+        ]
+      }
+    },
+    "wisdom": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          187
+        ]
+      }
+    },
+    "imagin": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          191
+        ]
+      }
+    },
+    "paradise": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          193
+        ]
+      }
+    },
+    "kind": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          197
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          349
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          77
+        ]
+      }
+    },
+    "library": {
+      "doc4": {
+        "freq": 2,
+        "positions": [
+          199,
+          207
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          139,
+          146
+        ]
+      }
+    },
+    "jorge": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          201
+        ]
+      }
+    },
+    "lui": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          202
+        ]
+      }
+    },
+    "borge": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          203
+        ]
+      }
+    },
+    "late": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          212
+        ]
+      }
+    },
+    "been": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          219
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          235
+        ]
+      }
+    },
+    "george": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          221
+        ]
+      },
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          20
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          256
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          182
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          238
+        ]
+      }
+    },
+    "eliot": {
+      "doc4": {
+        "freq": 1,
+        "positions": [
+          222
+        ]
+      }
+    },
+    "thousand": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          4
+        ]
+      }
+    },
+    "he": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          7
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          81
+        ]
+      }
+    },
+    "dy": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          8
+        ]
+      }
+    },
+    "said": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          9
+        ]
+      }
+    },
+    "jojen": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          10
+        ]
+      }
+    },
+    "r": {
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          21,
+          22
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          203,
+          204
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          239,
+          240
+        ]
+      }
+    },
+    "cup": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          36
+        ]
+      }
+    },
+    "large": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          39
+        ]
+      }
+    },
+    "enough": {
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          40,
+          45
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          222
+        ]
+      }
+    },
+    "long": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          44
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          221
+        ]
+      }
+    },
+    "suit": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          47
+        ]
+      }
+    },
+    "me": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          48
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          83,
+          379
+        ]
+      },
+      "doc8": {
+        "freq": 3,
+        "positions": [
+          109,
+          257,
+          264
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          37,
+          42
+        ]
+      }
+    },
+    "ly": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          61
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          188,
+          189
+        ]
+      }
+    },
+    "eventual": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          64
+        ]
+      }
+    },
+    "trust": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          67
+        ]
+      }
+    },
+    "anyth": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          88
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          104
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          10
+        ]
+      }
+    },
+    "rid": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          99
+        ]
+      }
+    },
+    "bicycle": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          101
+        ]
+      }
+    },
+    "balance": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          105
+        ]
+      }
+    },
+    "mov": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          109
+        ]
+      }
+    },
+    "thrill": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          125
+        ]
+      }
+    },
+    "kiss": {
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          128,
+          150
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          82
+        ]
+      }
+    },
+    "forehead": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          130
+        ]
+      }
+    },
+    "into": {
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          133,
+          139
+        ]
+      }
+    },
+    "star": {
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          138,
+          180
+        ]
+      }
+    },
+    "space": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          140
+        ]
+      }
+    },
+    "wise": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          148
+        ]
+      }
+    },
+    "listen": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          154
+        ]
+      }
+    },
+    "leave": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          159
+        ]
+      }
+    },
+    "left": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          163
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          78
+        ]
+      }
+    },
+    "dark": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          175
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          164
+        ]
+      }
+    },
+    "see": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          178
+        ]
+      },
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          115,
+          230
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          369
+        ]
+      },
+      "doc9": {
+        "freq": 3,
+        "positions": [
+          167,
+          342,
+          349
+        ]
+      }
+    },
+    "luth": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          183
+        ]
+      }
+    },
+    "king": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          184
+        ]
+      }
+    },
+    "jr": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          185
+        ]
+      }
+    },
+    "hope": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          188
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          63
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          206,
+          228
+        ]
+      }
+    },
+    "someone": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          194
+        ]
+      },
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          80
+        ]
+      }
+    },
+    "born": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          196
+        ]
+      }
+    },
+    "they": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          199
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          35
+        ]
+      }
+    },
+    "grow": {
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          200,
+          235
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          237
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          78
+        ]
+      }
+    },
+    "doe": {
+      "doc5": {
+        "freq": 2,
+        "positions": [
+          211,
+          223
+        ]
+      }
+    },
+    "begin": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          213
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          299
+        ]
+      }
+    },
+    "seem": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          219
+        ]
+      }
+    },
+    "battle": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          227
+        ]
+      }
+    },
+    "war": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          231
+        ]
+      }
+    },
+    "jame": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          238
+        ]
+      }
+    },
+    "baldwin": {
+      "doc5": {
+        "freq": 1,
+        "positions": [
+          239
+        ]
+      }
+    },
+    "would": {
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          4,
+          98
+        ]
+      }
+    },
+    "those": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          8
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          196,
+          226
+        ]
+      }
+    },
+    "notion": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          17
+        ]
+      }
+    },
+    "halve": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          22
+        ]
+      }
+    },
+    "nature": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          27
+        ]
+      }
+    },
+    "scare": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          41
+        ]
+      }
+    },
+    "fear": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          49
+        ]
+      },
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          272,
+          278
+        ]
+      }
+    },
+    "inspiration": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          50
+        ]
+      }
+    },
+    "am": {
+      "doc6": {
+        "freq": 3,
+        "positions": [
+          52,
+          63,
+          68
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          232
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          173
+        ]
+      }
+    },
+    "an": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          56
+        ]
+      },
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          20,
+          133
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          48
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          137
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          62
+        ]
+      }
+    },
+    "angel": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          57
+        ]
+      }
+    },
+    "sin": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          60
+        ]
+      }
+    },
+    "devil": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          66
+        ]
+      }
+    },
+    "big": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          75
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          363
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          64
+        ]
+      }
+    },
+    "were": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          93
+        ]
+      }
+    },
+    "physicist": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          96
+        ]
+      }
+    },
+    "probab": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          99
+        ]
+      }
+    },
+    "musician": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          102
+        ]
+      }
+    },
+    "often": {
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          104,
+          217
+        ]
+      }
+    },
+    "daydream": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          111
+        ]
+      }
+    },
+    "term": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          119
+        ]
+      }
+    },
+    "haruki": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          149
+        ]
+      }
+    },
+    "murakami": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          150
+        ]
+      }
+    },
+    "difference": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          156
+        ]
+      }
+    },
+    "between": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          157
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          59
+        ]
+      }
+    },
+    "its": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          164
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          315
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          235
+        ]
+      }
+    },
+    "limit": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          165
+        ]
+      }
+    },
+    "alexandre": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          167
+        ]
+      }
+    },
+    "duma": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          168
+        ]
+      }
+    },
+    "fil": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          169
+        ]
+      }
+    },
+    "he'": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          175
+        ]
+      }
+    },
+    "drug": {
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          178,
+          187
+        ]
+      }
+    },
+    "bella": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          181
+        ]
+      }
+    },
+    "stephenie": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          183
+        ]
+      }
+    },
+    "meyer": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          184
+        ]
+      }
+    },
+    "romance": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          188
+        ]
+      }
+    },
+    "loyal": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          195
+        ]
+      }
+    },
+    "ernest": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          200
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          257
+        ]
+      }
+    },
+    "hemingway": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          201
+        ]
+      },
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          258
+        ]
+      }
+    },
+    "novelist": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          206
+        ]
+      }
+    },
+    "quote": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          207
+        ]
+      }
+    },
+    "door": {
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          210,
+          225
+        ]
+      }
+    },
+    "anoth": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          214
+        ]
+      }
+    },
+    "open": {
+      "doc6": {
+        "freq": 2,
+        "positions": [
+          215,
+          236
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          49,
+          74
+        ]
+      }
+    },
+    "look": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          219
+        ]
+      }
+    },
+    "clos": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          224
+        ]
+      }
+    },
+    "helen": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          240
+        ]
+      }
+    },
+    "kell": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          241
+        ]
+      }
+    },
+    "isn't": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          246
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          251
+        ]
+      }
+    },
+    "bernard": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          257
+        ]
+      }
+    },
+    "shaw": {
+      "doc6": {
+        "freq": 1,
+        "positions": [
+          258
+        ]
+      }
+    },
+    "that'": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          0
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          29
+        ]
+      }
+    },
+    "drink": {
+      "doc7": {
+        "freq": 5,
+        "positions": [
+          4,
+          12,
+          18,
+          29,
+          39
+        ]
+      }
+    },
+    "pour": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          9
+        ]
+      }
+    },
+    "myself": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          10
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          169
+        ]
+      }
+    },
+    "bad": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          15
+        ]
+      }
+    },
+    "attempt": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          21
+        ]
+      }
+    },
+    "forget": {
+      "doc7": {
+        "freq": 3,
+        "positions": [
+          23,
+          53,
+          285
+        ]
+      }
+    },
+    "order": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          31
+        ]
+      }
+    },
+    "celebrate": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          33
+        ]
+      }
+    },
+    "bukowski": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          46
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          40
+        ]
+      }
+    },
+    "alcohol": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          49
+        ]
+      }
+    },
+    "don": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          51
+        ]
+      }
+    },
+    "t": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          52
+        ]
+      }
+    },
+    "face": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          55
+        ]
+      }
+    },
+    "was": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          60
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          128
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          74
+        ]
+      }
+    },
+    "suzanne": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          65,
+          90
+        ]
+      }
+    },
+    "collin": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          66,
+          91
+        ]
+      }
+    },
+    "hung": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          70
+        ]
+      }
+    },
+    "game": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          71
+        ]
+      }
+    },
+    "madly": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          74
+        ]
+      }
+    },
+    "right": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          80
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          81
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          62
+        ]
+      }
+    },
+    "anytime": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          84
+        ]
+      }
+    },
+    "vulnerable": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          102,
+          186
+        ]
+      }
+    },
+    "wrung": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          110
+        ]
+      }
+    },
+    "possib": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          112
+        ]
+      }
+    },
+    "broken": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          113,
+          174
+        ]
+      }
+    },
+    "sure": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          119
+        ]
+      }
+    },
+    "intact": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          123
+        ]
+      }
+    },
+    "even": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          132
+        ]
+      }
+    },
+    "animal": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          134
+        ]
+      }
+    },
+    "wrap": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          135
+        ]
+      }
+    },
+    "careful": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          137
+        ]
+      }
+    },
+    "round": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          138
+        ]
+      }
+    },
+    "hobby": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          140
+        ]
+      }
+    },
+    "luxury": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          143
+        ]
+      }
+    },
+    "avoid": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          144
+        ]
+      }
+    },
+    "entangle": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          146
+        ]
+      }
+    },
+    "lock": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          147
+        ]
+      }
+    },
+    "safe": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          150,
+          163
+        ]
+      }
+    },
+    "casket": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          153,
+          162
+        ]
+      }
+    },
+    "coffin": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          155
+        ]
+      }
+    },
+    "selfish": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          158
+        ]
+      }
+    },
+    "motionless": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          165
+        ]
+      }
+    },
+    "airless": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          166
+        ]
+      }
+    },
+    "unbreakable": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          178
+        ]
+      }
+    },
+    "impenetrable": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          179
+        ]
+      }
+    },
+    "irredeemable": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          180
+        ]
+      }
+    },
+    "wand": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          198,
+          213
+        ]
+      }
+    },
+    "lost": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          200,
+          210
+        ]
+      }
+    },
+    "tolkien": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          205
+        ]
+      }
+    },
+    "bilbo": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          208
+        ]
+      }
+    },
+    "journey": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          209
+        ]
+      }
+    },
+    "quest": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          211
+        ]
+      }
+    },
+    "travel": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          212
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          303
+        ]
+      }
+    },
+    "pity": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          216,
+          220
+        ]
+      }
+    },
+    "dead": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          218
+        ]
+      }
+    },
+    "above": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          224
+        ]
+      }
+    },
+    "writ": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          244,
+          262
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          163
+        ]
+      },
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          186,
+          187
+        ]
+      }
+    },
+    "sit": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          249
+        ]
+      }
+    },
+    "down": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          250
+        ]
+      }
+    },
+    "typewrit": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          253
+        ]
+      }
+    },
+    "blee": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          255
+        ]
+      }
+    },
+    "finish": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          263
+        ]
+      }
+    },
+    "each": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          264
+        ]
+      }
+    },
+    "done": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          268,
+          273
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          118
+        ]
+      }
+    },
+    "could": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          276
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          13,
+          136
+        ]
+      }
+    },
+    "blund": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          278
+        ]
+      }
+    },
+    "absurd": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          280
+        ]
+      }
+    },
+    "doubt": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          282
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          243
+        ]
+      }
+    },
+    "crept": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          283
+        ]
+      }
+    },
+    "soon": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          288
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          111
+        ]
+      }
+    },
+    "tomorrow": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          292
+        ]
+      }
+    },
+    "new": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          295
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          11
+        ]
+      }
+    },
+    "shall": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          298
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          130
+        ]
+      }
+    },
+    "serene": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          301
+        ]
+      }
+    },
+    "spirit": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          307
+        ]
+      }
+    },
+    "encumb": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          310
+        ]
+      }
+    },
+    "regret": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          322
+        ]
+      }
+    },
+    "school": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          328
+        ]
+      }
+    },
+    "interfere": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          329
+        ]
+      }
+    },
+    "education": {
+      "doc7": {
+        "freq": 2,
+        "positions": [
+          332,
+          338
+        ]
+      }
+    },
+    "heard": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          341
+        ]
+      }
+    },
+    "trouble": {
+      "doc7": {
+        "freq": 4,
+        "positions": [
+          344,
+          372,
+          377,
+          385
+        ]
+      },
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          45
+        ]
+      }
+    },
+    "ahead": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          353
+        ]
+      }
+    },
+    "behind": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          358
+        ]
+      }
+    },
+    "bought": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          361
+        ]
+      }
+    },
+    "bat": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          364
+        ]
+      }
+    },
+    "i'm": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          365
+        ]
+      },
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          196,
+          200
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          26
+        ]
+      }
+    },
+    "ready": {
+      "doc7": {
+        "freq": 1,
+        "positions": [
+          367
+        ]
+      }
+    },
+    "had": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          2
+        ]
+      }
+    },
+    "flow": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          4
+        ]
+      }
+    },
+    "walk": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          14
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          135
+        ]
+      }
+    },
+    "garden": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          17
+        ]
+      }
+    },
+    "forev": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          18
+        ]
+      }
+    },
+    "alfr": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          20
+        ]
+      }
+    },
+    "tennyson": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          21
+        ]
+      }
+    },
+    "crazy": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          30
+        ]
+      }
+    },
+    "horrible": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          33
+        ]
+      }
+    },
+    "lead": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          37
+        ]
+      }
+    },
+    "hav": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          47
+        ]
+      }
+    },
+    "insist": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          57
+        ]
+      }
+    },
+    "com": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          59
+        ]
+      }
+    },
+    "along": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          60
+        ]
+      }
+    },
+    "put": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          64
+        ]
+      }
+    },
+    "terry": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          69
+        ]
+      }
+    },
+    "pratchett": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          70
+        ]
+      }
+    },
+    "low": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          84
+        ]
+      }
+    },
+    "oh": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          88
+        ]
+      }
+    },
+    "knock": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          108
+        ]
+      }
+    },
+    "out": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          110
+        ]
+      },
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          261
+        ]
+      }
+    },
+    "wish": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          122
+        ]
+      }
+    },
+    "author": {
+      "doc8": {
+        "freq": 2,
+        "positions": [
+          124,
+          159
+        ]
+      }
+    },
+    "wrote": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          126
+        ]
+      }
+    },
+    "terrific": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          130
+        ]
+      }
+    },
+    "call": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          137
+        ]
+      }
+    },
+    "him": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          138
+        ]
+      }
+    },
+    "phone": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          142
+        ]
+      }
+    },
+    "whenev": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          143
+        ]
+      }
+    },
+    "felt": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          145
+        ]
+      }
+    },
+    "d": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          155
+        ]
+      }
+    },
+    "saling": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          156
+        ]
+      }
+    },
+    "literature": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          161
+        ]
+      }
+    },
+    "reason": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          165
+        ]
+      }
+    },
+    "talk": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          167
+        ]
+      }
+    },
+    "whose": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          177
+        ]
+      }
+    },
+    "answ": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          178
+        ]
+      }
+    },
+    "accept": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          180
+        ]
+      }
+    },
+    "carlin": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          183
+        ]
+      }
+    },
+    "insan": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          187
+        ]
+      }
+    },
+    "self": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          190
+        ]
+      }
+    },
+    "indulgence": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          191
+        ]
+      }
+    },
+    "dream": {
+      "doc8": {
+        "freq": 4,
+        "positions": [
+          198,
+          225,
+          226,
+          227
+        ]
+      }
+    },
+    "someday": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          207
+        ]
+      }
+    },
+    "join": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          209
+        ]
+      }
+    },
+    "beatle": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          223
+        ]
+      }
+    },
+    "connection": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          224
+        ]
+      }
+    },
+    "peace": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          230
+        ]
+      }
+    },
+    "free": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          233
+        ]
+      }
+    },
+    "prejudice": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          236
+        ]
+      }
+    },
+    "equal": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          240
+        ]
+      }
+    },
+    "w": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          242
+        ]
+      }
+    },
+    "field": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          244
+        ]
+      }
+    },
+    "sinist": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          248
+        ]
+      }
+    },
+    "question": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          250
+        ]
+      }
+    },
+    "stop": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          263
+        ]
+      }
+    },
+    "ayn": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          266
+        ]
+      }
+    },
+    "rand": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          267
+        ]
+      }
+    },
+    "praise": {
+      "doc8": {
+        "freq": 1,
+        "positions": [
+          274
+        ]
+      }
+    },
+    "made": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          4
+        ]
+      }
+    },
+    "tri": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          9
+        ]
+      }
+    },
+    "lady'": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          19
+        ]
+      }
+    },
+    "very": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          22
+        ]
+      }
+    },
+    "rapid": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          23
+        ]
+      }
+    },
+    "jump": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          25
+        ]
+      }
+    },
+    "admiration": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          27
+        ]
+      }
+    },
+    "matrimony": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          33
+        ]
+      }
+    },
+    "moment": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          36
+        ]
+      }
+    },
+    "romantic": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          44
+        ]
+      }
+    },
+    "women": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          45
+        ]
+      }
+    },
+    "easy": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          66
+        ]
+      }
+    },
+    "boy": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          72
+        ]
+      }
+    },
+    "brave": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          79
+        ]
+      }
+    },
+    "stray": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          82
+        ]
+      }
+    },
+    "across": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          83
+        ]
+      }
+    },
+    "path": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          85
+        ]
+      }
+    },
+    "lord": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          87
+        ]
+      }
+    },
+    "voldemort": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          88
+        ]
+      }
+    },
+    "cedric": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          90
+        ]
+      }
+    },
+    "diggory": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          91
+        ]
+      }
+    },
+    "integr": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          98
+        ]
+      }
+    },
+    "declare": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          100
+        ]
+      }
+    },
+    "after": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          101
+        ]
+      }
+    },
+    "enjoy": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          106
+        ]
+      }
+    },
+    "tire": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          113
+        ]
+      }
+    },
+    "house": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          125
+        ]
+      }
+    },
+    "own": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          128
+        ]
+      }
+    },
+    "miserable": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          132
+        ]
+      }
+    },
+    "excellent": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          138
+        ]
+      }
+    },
+    "few": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          150
+        ]
+      }
+    },
+    "whom": {
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          152,
+          160
+        ]
+      }
+    },
+    "still": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          157
+        ]
+      }
+    },
+    "fewer": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          158
+        ]
+      }
+    },
+    "dissatisfi": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          175
+        ]
+      }
+    },
+    "confirm": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          181
+        ]
+      }
+    },
+    "belief": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          183
+        ]
+      }
+    },
+    "inconsistency": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          186
+        ]
+      }
+    },
+    "charact": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          190
+        ]
+      }
+    },
+    "dependence": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          195
+        ]
+      }
+    },
+    "plac": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          199
+        ]
+      }
+    },
+    "appearance": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          202
+        ]
+      }
+    },
+    "merit": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          204
+        ]
+      }
+    },
+    "sense": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          206
+        ]
+      }
+    },
+    "elizabeth": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          212
+        ]
+      }
+    },
+    "bennet": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          213
+        ]
+      }
+    },
+    "start": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          224
+        ]
+      }
+    },
+    "age": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          235
+        ]
+      }
+    },
+    "fairytale": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          236
+        ]
+      }
+    },
+    "necessari": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          242
+        ]
+      }
+    },
+    "god": {
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          245,
+          270
+        ]
+      }
+    },
+    "wond": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          254
+        ]
+      }
+    },
+    "painful": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          256
+        ]
+      }
+    },
+    "turn": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          260
+        ]
+      }
+    },
+    "follow": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          275
+        ]
+      }
+    },
+    "fully": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          285
+        ]
+      }
+    },
+    "prepar": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          287
+        ]
+      }
+    },
+    "die": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          289
+        ]
+      },
+      "doc1": {
+        "freq": 3,
+        "positions": [
+          32,
+          39,
+          59
+        ]
+      }
+    },
+    "lie": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          301
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          105
+        ]
+      }
+    },
+    "around": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          306
+        ]
+      },
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          136
+        ]
+      }
+    },
+    "putt": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          313
+        ]
+      }
+    },
+    "shoe": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          316
+        ]
+      }
+    },
+    "sun": {
+      "doc9": {
+        "freq": 2,
+        "positions": [
+          335,
+          361
+        ]
+      }
+    },
+    "risen": {
+      "doc9": {
+        "freq": 1,
+        "positions": [
+          337
+        ]
+      }
+    },
+    "sigh": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          3
+        ]
+      }
+    },
+    "terrible": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          9
+        ]
+      }
+    },
+    "therefore": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          13
+        ]
+      }
+    },
+    "treat": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          15
+        ]
+      }
+    },
+    "caution": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          18
+        ]
+      }
+    },
+    "jimi": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          52
+        ]
+      }
+    },
+    "hendrix": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          53
+        ]
+      }
+    },
+    "awful": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          63
+        ]
+      }
+    },
+    "barrie": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          69
+        ]
+      }
+    },
+    "e": {
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          87,
+          88
+        ]
+      }
+    },
+    "cumm": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          89
+        ]
+      }
+    },
+    "comfort": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          102
+        ]
+      }
+    },
+    "khal": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          107
+        ]
+      }
+    },
+    "hosseini": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          108
+        ]
+      }
+    },
+    "consid": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          120
+        ]
+      }
+    },
+    "his": {
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          123,
+          132
+        ]
+      }
+    },
+    "view": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          126
+        ]
+      }
+    },
+    "climb": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          129
+        ]
+      }
+    },
+    "skin": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          133
+        ]
+      }
+    },
+    "harp": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          140
+        ]
+      }
+    },
+    "lee": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          141
+        ]
+      }
+    },
+    "empathy": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          146
+        ]
+      }
+    },
+    "write": {
+      "doc1": {
+        "freq": 3,
+        "positions": [
+          150,
+          171,
+          185
+        ]
+      }
+    },
+    "written": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          157
+        ]
+      }
+    },
+    "difficult": {
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          165,
+          182
+        ]
+      }
+    },
+    "grown": {
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          167,
+          183
+        ]
+      }
+    },
+    "ups": {
+      "doc1": {
+        "freq": 2,
+        "positions": [
+          168,
+          184
+        ]
+      }
+    },
+    "madeleine": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          176
+        ]
+      }
+    },
+    "l'engle": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          177
+        ]
+      }
+    },
+    "tell": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          189
+        ]
+      }
+    },
+    "worthy": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          197
+        ]
+      }
+    },
+    "person'": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          207
+        ]
+      }
+    },
+    "sword": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          226
+        ]
+      }
+    },
+    "whetstone": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          229
+        ]
+      }
+    },
+    "edge": {
+      "doc1": {
+        "freq": 1,
+        "positions": [
+          236
+        ]
+      }
+    }
+  }
+}

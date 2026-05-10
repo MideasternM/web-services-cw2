@@ -14,6 +14,10 @@ import logging
 import os
 import sys
 
+# Allow running as: python src/main.py  (from project root)
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from src.crawler import crawl_site
 from src.indexer import build_index, save_index, load_index
 from src.search import find, print_index_entry
 
@@ -66,7 +70,8 @@ def main() -> None:
         if cmd == "build":
             print("Crawling website (this may take ~1 minute)...")
             try:
-                index = build_index()
+                pages = crawl_site()
+                index = build_index(pages)
                 save_index(index, INDEX_PATH)
                 print(
                     f"Done. {index['total_docs']} pages, "
